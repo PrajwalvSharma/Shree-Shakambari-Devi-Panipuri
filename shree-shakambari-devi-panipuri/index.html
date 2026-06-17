@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Authentic Karnataka Style Panipuri and Chaat in Shivamogga. Fresh, crispy, spicy, and hygienic.">
+    <title>Shree Shakambari Devi Panipuri Stall</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text" data-i18n="logo_text">SHREE SHAKAMBARI DEVI</span>
+                <span class="logo-sub" data-i18n="logo_sub">PANIPURI STALL</span>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+                <li class="nav-item"><a href="#menu" class="nav-link" data-i18n="nav_menu">Menu</a></li>
+                <li class="nav-item"><a href="#specials" class="nav-link" data-i18n="nav_specials">Specials</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link" data-i18n="nav_about">About Us</a></li>
+                <li class="nav-item"><a href="#gallery" class="nav-link" data-i18n="nav_gallery">Gallery</a></li>
+                <li class="nav-item"><a href="#reviews" class="nav-link" data-i18n="nav_reviews">Reviews</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+                <li class="nav-item"><button id="lang-toggle-btn" class="btn btn-outline"
+                        style="padding: 0.5rem 1rem; margin-left: 1rem;" onclick="toggleLanguage()">ಕನ್ನಡ</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content scroll-reveal">
+            <h1 data-i18n="hero_title">Authentic Karnataka Style Panipuri</h1>
+            <p class="hero-subheading" data-i18n="hero_sub">Fresh • Crispy • Spicy • Hygienic</p>
+            <p class="hero-location"><i class="fas fa-map-marker-alt"></i> <span data-i18n="hero_loc">Shivamogga,
+                    Karnataka</span></p>
+            <div class="hero-ctas">
+                <a href="https://wa.me/918867802792?text=Hi!%20I%20want%20to%20order%20delicious%20chaat."
+                    target="_blank" class="btn btn-primary btn-ripple"><i class="fab fa-whatsapp"></i> <span
+                        data-i18n="btn_whatsapp">Order on
+                        WhatsApp</span></a>
+                <a href="#menu" class="btn btn-secondary btn-ripple" data-i18n="btn_menu">View Menu</a>
+                <a href="http://zoma.to/r/21862754" target="_blank" class="btn btn-outline btn-ripple"><i
+                        class="fas fa-motorcycle"></i> <span data-i18n="btn_zomato">Order Now</span></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title scroll-reveal" data-i18n="menu_title">Our Delicious Menu</h2>
+            <p class="section-subtitle scroll-reveal" data-i18n="menu_sub">Handcrafted street food made with authentic
+                local flavors</p>
+
+            <div class="menu-grid">
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Pani Puri.png" alt="Panipuri" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span
+                                data-i18n="veg_badge">Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_panipuri_title">Panipuri</h3>
+                        <div class="card-footer">
+                            <span class="price">₹40</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/MasalaPuri.png" alt="Masala Puri" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span
+                                data-i18n="veg_badge">Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_masalapuri_title">Masala Puri</h3>
+                        <div class="card-footer">
+                            <span class="price">₹40</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/SevPuri.png" alt="Sev Puri" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span
+                                data-i18n="veg_badge">Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_sevpuri_title">Sev Puri</h3>
+                        <div class="card-footer">
+                            <span class="price">₹50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/SukkaPuri.png" alt="Dahi Puri" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span
+                                data-i18n="veg_badge">Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_dahipuri_title">Dahi Puri</h3>
+                        <div class="card-footer">
+                            <span class="price">₹50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/BhelPuri.png" alt="Bhel Puri" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span
+                                data-i18n="veg_badge">Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_bhelpuri_title">Bhel Puri</h3>
+                        <div class="card-footer">
+                            <span class="price">₹45</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Sukka.png" alt="SukkaPuri" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span
+                                data-i18n="veg_badge">Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_sukhapuri_title">SukkaPuri</h3>
+                        <div class="card-footer">
+                            <span class="price">₹45</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6 Additional Menu Cards -->
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Nipat Masala.png" alt="Nipat Masala" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span>Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_nipatmasala_title">Nipat Masala</h3>
+                        <div class="card-footer">
+                            <span class="price">₹35</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Baledindu Masala.png" alt="Baledindu Masala" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span>Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_baledindumasala_title">Baledindu Masala</h3>
+                        <div class="card-footer">
+                            <span class="price">₹40</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Thikki Masala.png" alt="Thikki Masala" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span>Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_thikkimasala_title">Thikki Masala</h3>
+                        <div class="card-footer">
+                            <span class="price">₹45</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Aloo Puri.png" alt="Aloo Puri" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span>Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_aloopuri_title">Aloo Puri</h3>
+                        <div class="card-footer">
+                            <span class="price">₹45</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Tikki Dry Chart.png" alt="Tikki Dry Chart" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span>Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_tikkidrychart_title">Tikki Dry Chart</h3>
+                        <div class="card-footer">
+                            <span class="price">₹35</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/KadleKalu Masala.png" alt="KadleKalu Masala" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span>Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_kadlekalumasala_title">KadleKalu Masala</h3>
+                        <div class="card-footer">
+                            <span class="price">₹40</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 Additional Menu Cards -->
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Sweet Corn Masala.png" alt="SweetCorn Masala" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span>Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_sweetcornmasala_title">SweetCorn Masala</h3>
+                        <div class="card-footer">
+                            <span class="price">₹40</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Tikki Dahi.png" alt="Tikki Dahi" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span>Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_tikkidahi_title">Tikki Dahi</h3>
+                        <div class="card-footer">
+                            <span class="price">₹50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="Gallery/Nipat Bhel.png" alt="Nipat Bhel" loading="lazy">
+                        <span class="badge veg-badge"><i class="fas fa-circle"></i> <span>Veg</span></span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="item_nipatbhel_title">Nipat Bhel</h3>
+                        <div class="card-footer">
+                            <span class="price">₹50</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="specials" class="section highlight-accent">
+        <div class="container">
+            <h2 class="section-title scroll-reveal" data-i18n="specials_title">Weekend Special Combos</h2>
+            <p class="section-subtitle scroll-reveal" data-i18n="specials_sub">Gather your squad and save big on your
+                favorite treats!</p>
+
+            <div class="specials-grid">
+                <div class="combo-card scroll-reveal">
+                    <div class="combo-badge" data-i18n="combo_best">Best Seller</div>
+                    <h3 data-i18n="combo_fam_title">Family Combo</h3>
+                    <p class="combo-desc" data-i18n="combo_fam_desc">2 Panipuri + 2 Masala Puri + 2 Dahi Puri + Free
+                        Sukha Puri</p>
+                    <div class="combo-pricing">
+                        <span class="old-price">₹300</span>
+                        <span class="new-price">₹260</span>
+                    </div>
+                    <a href="https://wa.me/918867802792?text=I%20want%20to%20order%20the%20Family%20Combo"
+                        target="_blank" class="btn btn-primary btn-full btn-ripple" data-i18n="combo_btn">Order Now</a>
+                </div>
+
+                <div class="combo-card scroll-reveal">
+                    <div class="combo-badge" data-i18n="combo_pop">Popular</div>
+                    <h3 data-i18n="combo_fri_title">Friends Combo</h3>
+                    <p class="combo-desc" data-i18n="combo_fri_desc">3 Panipuri + 2 Sev Puri + 1 Bhel Puri</p>
+                    <div class="combo-pricing">
+                        <span class="old-price">₹265</span>
+                        <span class="new-price">₹235</span>
+                    </div>
+                    <a href="https://wa.me/918867802792?text=I%20want%20to%20order%20the%20Friends%20Combo"
+                        target="_blank" class="btn btn-primary btn-full btn-ripple" data-i18n="combo_btn">Order Now</a>
+                </div>
+
+                <div class="combo-card scroll-reveal">
+                    <div class="combo-badge" data-i18n="combo_hot">Hot Choice</div>
+                    <h3 data-i18n="combo_spicy_title">Spicy Challenge Combo</h3>
+                    <p class="combo-desc" data-i18n="combo_spicy_desc">2 Ultra-Spicy Panipuri Sets + 1 Sweet Dahi Puri
+                        to cool down.</p>
+                    <div class="combo-pricing">
+                        <span class="old-price">₹130</span>
+                        <span class="new-price">₹110</span>
+                    </div>
+                    <a href="https://wa.me/918867802792?text=I%20dare%20to%20order%20the%20Spicy%20Challenge%20Combo"
+                        target="_blank" class="btn btn-primary btn-full btn-ripple" data-i18n="combo_spicy_btn">Take
+                        Challenge</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container about-container">
+            <div class="about-img scroll-reveal">
+                <img src="Gallery/Tikki Dahi.png" alt="Tikki Dahi" loading="lazy">
+            </div>
+            <div class="about-content scroll-reveal">
+                <h2 class="section-title left-align" data-i18n="about_title">Our Taste Story</h2>
+                <p data-i18n="about_p1"><strong>SHREE SHAKAMBARI DEVI PANIPURI STALL</strong> serves authentic
+                    Karnataka-style chaat with
+                    fresh ingredients, traditional taste, and hygienic preparation in Shivamogga.</p>
+                <p data-i18n="about_p2">We believe that street food should not only delight your taste buds but also
+                    remain thoroughly clean
+                    and pure. That's why we use purified water exclusively and source crisp components daily.</p>
+
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-hand-sparkles"></i></div>
+                        <div>
+                            <h4 data-i18n="feat_1_title">100% Hygienic</h4>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-mortar-pestle"></i></div>
+                        <div>
+                            <h4 data-i18n="feat_2_title">Authentic Flavors</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title scroll-reveal" data-i18n="gallery_title">Glimpses of Flavor</h2>
+            <p class="section-subtitle scroll-reveal" data-i18n="gallery_sub">Take a visual tour of our crispy puris and
+                bustling stall</p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item scroll-reveal">
+                    <img src="Gallery/SukkaPuri.png" alt="Dahi Puri" loading="lazy">
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    <img src="Gallery/BhelPuri.png" alt="BhelPuri" loading="lazy">
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    <img src="Gallery/MasalaPuri.png" alt="Masala Puri" loading="lazy">
+                </div>
+                <div class="gallery-item scroll-reveal">
+                    <img src="Gallery/Thikki Masala.png" alt="Thikki Masala" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Enlarged view">
+    </div>
+
+    <section id="reviews" class="section">
+        <div class="container">
+            <h2 class="section-title scroll-reveal" data-i18n="reviews_title">What Our Customers Say</h2>
+            <p class="section-subtitle scroll-reveal" data-i18n="reviews_sub">Loved by local foodies across Shivamogga
+            </p>
+
+            <div class="reviews-slider-container scroll-reveal">
+                <div class="reviews-wrapper" id="reviews-wrapper">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="avatar">R</div>
+                            <div>
+                                <h4>Rahul Hegde</h4>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text" data-i18n="review_1">"The absolute best Masala Puri you can find in
+                            Shivamogga. It's clean,
+                            spicy, and the taste is highly consistent every weekend."</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="avatar">P</div>
+                            <div>
+                                <h4>Priya Rao</h4>
+                                <div class="stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <p class="review-text" data-i18n="review_2">"Extremely hygienic setup! The Panipuri water is
+                            wonderfully ice-cold and
+                            tangy. Highly recommend bringing family here."</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="avatar">A</div>
+                            <div>
+                                <h4>Amit Gowda</h4>
+                                <div class="stars">★★★★☆</div>
+                            </div>
+                        </div>
+                        <p class="review-text" data-i18n="review_3">"Love their Dahi Puri and Sukha Puri. Very fast
+                            service even during heavy
+                            evening crowds. Truly iconic local stall flavor."</p>
+                    </div>
+                </div>
+                <div class="slider-dots" id="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section highlight-accent text-center">
+        <div class="container">
+            <div class="payment-card scroll-reveal">
+                <h2><i class="fas fa-qrcode"></i> <span data-i18n="scan_title">Scan & Pay</span></h2>
+                <p data-i18n="scan_sub">Skip the cash hassle! We accept all major UPI payments securely.</p>
+                <div class="qr-placeholder">
+                    <i class="fas fa-qrcode qr-icon"></i>
+                    <p class="qr-tag" data-i18n="scan_qr">UPI QR CODE</p>
+                </div>
+                <p class="upi-id"><strong>UPI ID:</strong> shreeshakambari@upi</p>
+                <div class="payment-icons">
+                    <i class="fab fa-google-pay"></i>
+                    <i class="fab fa-amazon-pay"></i>
+                    <span class="bhim-logo">BHIM UPI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <div class="location-wrapper scroll-reveal">
+                <h2 class="section-title left-align" data-i18n="loc_title">Find Our Stall</h2>
+                <div class="grid-2">
+                    <div class="address-card">
+                        <p><i class="fas fa-store-alt font-accent"></i> <strong data-i18n="loc_name">Shree Shakambari
+                                Devi
+                                Panipuri
+                                Stall</strong></p>
+                        <p><i class="fas fa-map-marker-alt font-accent"></i> <span data-i18n="loc_addr">001,ANK Rd,
+                                Venkatesh Nagar, Gandhi Nagar, Shivamogga, Karnataka -
+                                577201</span>
+                        </p>
+                        <p><i class="fas fa-clock font-accent"></i> <span data-i18n="loc_time">Open Daily: 4:30 PM -
+                                10:00
+                                PM</span></p>
+                        <p><i class="fas fa-phone-alt font-accent"></i> <span data-i18n="loc_phone">Phone: +91 88678
+                                02792</span></p>
+                    </div>
+
+                    <div class="map-wrapper">
+                        <div class="map-container">
+                            <iframe
+                                src="https://maps.google.com/maps?q=001,ANK+Rd,+Venkatesh+Nagar,+Gandhi+Nagar,+Shivamogga,+Karnataka+577201&output=embed&z=17"
+                                title="Shree Shakambari Devi Panipuri Stall Location" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="map-directions-bar">
+                            <a href="https://maps.app.goo.gl/osYEgzQJUpytLBa8A" target="_blank"
+                                class="btn btn-secondary btn-ripple"><i class="fas fa-directions"></i> <span
+                                    data-i18n="loc_map_btn">Open Navigation Maps</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <h3 data-i18n="footer_about_title">SHREE SHAKAMBARI DEVI</h3>
+                <p data-i18n="footer_about_desc">Serving pure, delicious, and crunchy happiness since inception. Namma
+                    Shivamogga's favorite spot for
+                    evening spicy snacks.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_links">Quick Links</h4>
+                <ul>
+                    <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                    <li><a href="#menu" data-i18n="nav_menu">Menu</a></li>
+                    <li><a href="#specials" data-i18n="nav_specials">Specials</a></li>
+                    <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-socials">
+                <h4 data-i18n="footer_socials">Connect With Us</h4>
+                <div class="social-icons">
+                    <a href="tel:+918867802792" aria-label="Phone Call"><i class="fas fa-phone"></i></a>
+                    <a href="https://wa.me/918867802792" target="_blank" aria-label="WhatsApp Link"><i
+                            class="fab fa-whatsapp"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram Link"><i
+                            class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom" style="text-align: center;">
+            <p data-i18n="footer_rights">&copy; 2026 Shree Shakambari Devi Panipuri Shivamogga. All Rights Reserved |
+                Designed &amp; Developed by Sharma Group.</p>
+        </div>
+    </footer>
+
+    <div class="fab-container">
+        <a href="https://wa.me/918867802792?text=Hi,%20I'd%20like%20to%20order%20some%20chaat!" target="_blank"
+            class="fab-btn fab-whatsapp" aria-label="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+918867802792" class="fab-btn fab-call" aria-label="Call Us Now">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <a href="https://instagram.com" target="_blank" class="fab-btn fab-instagram"
+            aria-label="Follow us on Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+
+    <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
